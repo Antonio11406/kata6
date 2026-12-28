@@ -246,4 +246,4 @@ Se han realizado comprobaciones manuales sobre la base de datos SQLite y el adap
 
 ## Vídeo explicativo
 
-- **Enlace al vídeo (duración máxima 7 minutos):** [Ver vídeo explicativo](https://drive.google.com/file/d/1Bqrrrz8lc4Kjwch_PTyFKMBECP9HVrXg/view?usp=sharing)
+- **Enlace al vídeo (duración máxima 7 minutos):** (https://drive.google.com/file/d/1Bqrrrz8lc4Kjwch_PTyFKMBECP9HVrXg/view?usp=sharing)
